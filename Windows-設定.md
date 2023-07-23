@@ -57,3 +57,48 @@
 ### Visual Studio Code
 - 「Get Started with VS Code」 > 「Sync to and from other devices」を選択すると出てくる「Enable Setting Sync」 > 「Sign in & Turn on」 > 「Sign in with GitHub」 > Continue > Visual Studio Codeを開く > Open
   - 設定が同期できたらRestart
+
+### Docker Desktop
+- 設定 > Resources > WSL INTEGRATION > Ubuntuをオン > Apply & Restart
+- WSLで`docker -v`が使えることを確認
+
+### Windows Terminal
+
+- Windows Terminalの設定を行う。
+  - 設定 > 操作(カーソル)
+    - 「選択範囲をクリップボードに自動でコピーする」をONにする
+  - 設定 > 操作(キーボード)
+    - 貼り付けの`Ctrl + V`を削除する ※Vimのキーバインドと被るため
+  - プロファイル：規定値
+    - 外観
+      - テキスト
+        - フォントフェイス
+          - SauceCodePro Nerd Font
+        - フォントサイズ
+          - 11
+  - プロファイル： Ubuntu-22.04
+    - 全般
+      - 名前
+        - 「snyt45」に設定
+      - 開始ディレクトリ
+        - `\\wsl.localhost\Ubuntu-22.04\home\snyt45`に設定
+      - タブタイトル名
+        - 「snyt45」に設定
+      - 外観
+        - カーソルの形を「バー」に設定
+    - 詳細設定
+      - ベル通知スタイル
+        - 音によるチャイム オフ
+      - タイトルの変更を表示しない オン
+        - タブタイトルを反映させるための設定
+  - スタートアップ
+    - 既定のプロファイル
+      - Windows PowerShell から 「snyt45」にする
+  - カラーテーマ設定
+    - gruvbox
+      - https://windowsterminalthemes.dev/?theme=Gruvbox%20Dark
+    - 手順
+      1. Gruvbox Darkを選択して「Get theme」してコピー
+      2. Windows Terminal > 設定 > JSONファイルを開く > shemesに追加する
+        - ![](https://firebasestorage.googleapis.com/v0/b/firescript-577a2.appspot.com/o/imgs%2Fapp%2Fyuta_sano%2FSjYZvSjZLB.png?alt=media&token=107c48b8-f3e6-402c-9281-869a81882e6d)
+      3. プロファイル > 規定値 > 外観 > 配色を「Gruvbox Dark」に変更する
