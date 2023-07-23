@@ -58,7 +58,21 @@
 - 「Get Started with VS Code」 > 「Sync to and from other devices」を選択すると出てくる「Enable Setting Sync」 > 「Sign in & Turn on」 > 「Sign in with GitHub」 > Continue > Visual Studio Codeを開く > Open
   - 設定が同期できたらRestart
 
-## [WSL2構築](https://github.com/snyt45/workspace/wiki/WSL2-%E6%A7%8B%E7%AF%89)後に行う設定
+## WSL2構築
+
+WSL を更新する。
+
+```
+wsl --update
+```
+
+Ubuntu をインストールする。
+
+```
+wsl --install -d Ubuntu-22.04
+```
+
+## WSL2構築後に行う設定
 
 ### Docker Desktop
 - 設定 > Resources > WSL INTEGRATION > Ubuntuをオン > Apply & Restart
