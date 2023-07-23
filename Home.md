@@ -1,1 +1,1 @@
-Welcome to the workspace wiki!
+[Windowsのリストア手順](https://github.com/snyt45/workspace/wiki/Windows%E3%81%AE%E3%83%AA%E3%82%B9%E3%83%88%E3%82%A2%E6%89%8B%E9%A0%86)
