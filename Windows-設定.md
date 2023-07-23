@@ -62,6 +62,8 @@
 - 設定 > Resources > WSL INTEGRATION > Ubuntuをオン > Apply & Restart
 - WSLで`docker -v`が使えることを確認
 
+## WSL構築後に行う設定
+
 ### Windows Terminal
 
 - Windows Terminalの設定を行う。
