@@ -64,6 +64,16 @@
 - 設定 > Resources > WSL INTEGRATION > Ubuntuをオン > Apply & Restart
 - WSLで`docker -v`が使えることを確認
 
+### Nerd Font
+インストールを行う。
+
+```
+git clone --depth 1 https://github.com/ryanoasis/nerd-fonts.git
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope Process
+cd .\nerd-fonts\
+./install.ps1 SourceCodePro
+```
+
 ### Windows Terminal
 
 - Windows Terminalの設定を行う。
