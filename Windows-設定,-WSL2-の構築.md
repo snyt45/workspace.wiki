@@ -119,6 +119,7 @@ cd .\nerd-fonts\
         - 「snyt45」に設定
       - 開始ディレクトリ
         - `\\wsl.localhost\Ubuntu-22.04\home\snyt45`に設定
+        - 設定が上手くいかない場合は、[こちら](https://creepfablic.site/2022/06/28/wsl2-default-login-user-change/)をもとにデフォルトユーザーを設定する
       - タブタイトル名
         - 「snyt45」に設定
       - 外観
