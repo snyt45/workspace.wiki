@@ -57,6 +57,11 @@
 - 設定 > 背景とエフェクト
   - ぼかしに設定
 
+### Avast
+
+- メールのAvast署名を無効化する
+![image](https://github.com/snyt45/workspace/assets/18102695/475ada75-63c2-4db9-a1d0-ff7fc55ffbbb) 
+
 ### Snipaste
 - 環境設定 > コントロール > グローバルショートカット
   - 「カスタム切り取り」のショートカットを削除
