@@ -32,6 +32,15 @@
   - 発生したことを記録 `ON`
     - 最後を記録する `10分`
 
+## ソフトウェアインストール（手動）
+
+- Heptabase
+  - https://heptabase.com/
+- Nozbe
+  - https://nozbe.com/ja/
+- Ankerwork
+  - https://us.ankerwork.com/pages/download-software
+
 ## ソフトウェアの設定
 
 ### Google Chrome
