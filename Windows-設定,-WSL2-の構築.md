@@ -17,6 +17,8 @@
   - https://heptabase.com/
 - Ankerwork
   - https://us.ankerwork.com/pages/download-software
+- TaskChute Cloud
+  - https://taskchute.cloud/users/appdownload
 
 ## ソフトウェアの設定
 
