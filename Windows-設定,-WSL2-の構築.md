@@ -6,14 +6,14 @@
 
 ### Google日本語入力
 
-- [サイト](https://www.google.co.jp/ime/)からダウンロードすること ※winget経由だとデフォルト設定ができない
+- [サイト]()からダウンロードすること ※winget経由だとデフォルト設定ができない
 - 右下のIMEアイコンを右クリック > プロパティ > 一般
   - スペースの入力
     - 半角
 
 ### SlimBlade Pro
 
-- [KensingtonWorks](https://www.kensington.com/ja-jp/p/%E8%A3%BD%E5%93%81/%E3%82%B3%E3%83%B3%E3%83%88%E3%83%AD%E3%83%BC%E3%83%AB/%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%E3%83%9C%E3%83%BC%E3%83%AB/slimblade-pro%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%E3%83%9C%E3%83%BC%E3%83%AB3/)をダウンロードする
+- [KensingtonWorks]()をダウンロードする
 - 設定する
   - ボタン
     - 左上
@@ -29,10 +29,12 @@
 
 ## ソフトウェアインストール（手動）
 
+- Google日本語入力
+  - https://www.google.co.jp/ime/
+- KensingtonWorks
+  - https://www.kensington.com/ja-jp/p/%E8%A3%BD%E5%93%81/%E3%82%B3%E3%83%B3%E3%83%88%E3%83%AD%E3%83%BC%E3%83%AB/%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%E3%83%9C%E3%83%BC%E3%83%AB/slimblade-pro%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%E3%83%9C%E3%83%BC%E3%83%AB3/
 - Heptabase
   - https://heptabase.com/
-- Nozbe
-  - https://nozbe.com/ja/
 - Ankerwork
   - https://us.ankerwork.com/pages/download-software
 
