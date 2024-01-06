@@ -95,15 +95,8 @@ wsl --install -d Ubuntu-22.04
 - 設定 > Resources > WSL INTEGRATION > Ubuntuをオン > Apply & Restart
 - WSLで`docker -v`が使えることを確認
 
-### Nerd Font
-インストールを行う。
-
-```
-git clone --depth 1 https://github.com/ryanoasis/nerd-fonts.git
-Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope Process
-cd .\nerd-fonts\
-./install.ps1 SourceCodePro
-```
+### フォントのインストール
+[GitHub > yuru7/HackGen > Release](https://github.com/yuru7/HackGen/releases/latest) より、`HackGen_NF_vx.x.x.zip` をダウンロードの上、展開し `HackGenConsoleNF-Regular.ttf` をインストールする。
 
 ### Windows Terminal
 
@@ -116,7 +109,7 @@ cd .\nerd-fonts\
     - 外観
       - テキスト
         - フォントフェイス
-          - SauceCodePro Nerd Font
+          - HackGen Console NF
         - フォントサイズ
           - 11
   - プロファイル： Ubuntu-22.04
