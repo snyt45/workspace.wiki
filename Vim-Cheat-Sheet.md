@@ -131,6 +131,15 @@
 - 最近開いたファイルを検索: **`:CtrlPMRUFiles`** `,m`
 
 # fugitive
+- git status: **`:Git`, `:G`**
+- 現在開いているファイルをgit add: **`:Gwrite`, `:Gw`**
+- 現在開いているファイルのadd前の変更を取り消す: **`:GRead`, `:Gr`**
+- 現在開いているファイルをgit blame: **`:Git blame`**
+  - カーソル下のコミットでreblameし直す: **`-`**
+  - カーソル下のコミットログをpreview: **`p`**
+  - git blameを終了する: **`gq`**
+- git log: **`:Git log`**
+- 直前のコミットの差分を表示: **`:Git diff`**
 - 単語を指定してgit-grep: **`,g`**
 - カーソル下の単語でgit-grep: **`K`**
 
