@@ -133,6 +133,10 @@
 - quickfix内を検索: **`:CtrlPQuickfix`** `,q`
 - 最近開いたファイルを検索: **`:CtrlPMRUFiles`** `,m`
 
+# ctags
+- `.tags`ファイルが存在すれば、ファイル更新時に自動更新する(`update_ctags`) ※初回は`.tags`ファイルをプロジェクトのルートで作成する `ctags -R -f '.tags'`
+
+
 # fugitive
 - git status: **`:Git`, `:G`**
 - 現在開いているファイルをgit add: **`:Gwrite`, `:Gw`**
