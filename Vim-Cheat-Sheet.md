@@ -208,3 +208,7 @@
 - `:!git add %`でカレントファイルでgit addを実行する
 - `:!git reset %`でカレントファイルのgit addを取り消す
 - `:!git reset`ですべてのgit addを取り消す
+
+## git difftool
+- git configでvimdiffを指定
+- `:term`でvimでターミナルを開き、`git difftool`でdiffを開く
