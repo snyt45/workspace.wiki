@@ -178,8 +178,16 @@
 - 変更をプレビュー: `<Leader>hp`
 
 # よく使うGit操作
+## git status
+- `:term git status`でstatusの結果を出力する
+
+## git log
+- `:term git log %`でカレントファイルのlogの結果を出力する
+
 ## git blame
 - `C-w n`で新しいウィンドウを開く
 - `r !git blame #`でblameの結果を流し込む
+
 または
+
 - `:term git blmae %`でカレントファイルのblameの結果を出力する
