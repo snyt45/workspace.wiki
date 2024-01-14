@@ -185,7 +185,7 @@
 - もう一つのバッファの変更をgetする: `:diffget`, `do`, 選択して`:diffget`
 - もう一つのバッファに現在のバッファの変更をputする: `:diffput`, `dp`, 選択して`:diffput`
 
-# よく使うGit操作
+# Git
 ## git status
 - `:term git status`でstatusの結果を出力する `gs`
 
