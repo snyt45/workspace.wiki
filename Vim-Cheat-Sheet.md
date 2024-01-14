@@ -206,3 +206,4 @@
 ## git add
 - `::windo !git add %` で各ウィンドウのカレントファイルでgit addを実行する
 - `:!git add %`でカレントファイルでgit addを実行する
+- `:!git reset %`でカレントファイルのgit addを取り消す
