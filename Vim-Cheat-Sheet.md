@@ -155,6 +155,7 @@
 - 現在のバッファ内のタグを検索: `:CtrlPBufTag` `,f`
 - quickfix内を検索: `:CtrlPQuickfix` `,q`
 - 最近開いたファイルを検索: `:CtrlPMRUFiles` `,m`
+  - MRUモード中に`F7`で履歴をクリアできる see: https://github.com/kien/ctrlp.vim/issues/523
 
 # ctags
 - `.tags`ファイルが存在すれば、ファイル更新時に自動更新する(`update_ctags`) ※初回は`.tags`ファイルをプロジェクトのルートで作成する `ctags -R -f '.tags'`
