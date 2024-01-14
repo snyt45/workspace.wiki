@@ -187,10 +187,10 @@
 
 # よく使うGit操作
 ## git status
-- `:term git status`でstatusの結果を出力する
+- `:term git status`でstatusの結果を出力する `gs`
 
 ## git log
-- `:term git log %`でカレントファイルのlogの結果を出力する
+- `:term git log %`でカレントファイルのlogの結果を出力する `gl`
 
 ## git blame
 - `C-w n`で新しいウィンドウを開く
@@ -198,4 +198,11 @@
 
 または
 
-- `:term git blmae %`でカレントファイルのblameの結果を出力する
+- `:term git blmae %`でカレントファイルのblameの結果を出力する `gb`
+
+## git show
+- `:term git show [コミット]`で該当コミットのdiffの結果を出力する カーソル下にコミットがある状態で`go`
+
+## git add
+- `::windo !git add %` で各ウィンドウのカレントファイルでgit addを実行する
+- `:!git add %`でカレントファイルでgit addを実行する
