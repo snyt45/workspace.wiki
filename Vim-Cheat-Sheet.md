@@ -181,3 +181,5 @@
 ## git blame
 - `C-w n`で新しいウィンドウを開く
 - `r !git blame #`でblameの結果を流し込む
+または
+- `:term git blmae %`でカレントファイルのblameの結果を出力する
