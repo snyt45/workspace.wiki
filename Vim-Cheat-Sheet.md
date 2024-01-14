@@ -1,5 +1,8 @@
 参考：https://peteraba.com/blog/my-vanilla-vim-cheatsheet/
 
+# Vim起動
+- Explorerを開いた状態で起動する: `vi .`
+
 # 移動
 ## 単語移動
 - 次の単語の先頭: **`w`**
