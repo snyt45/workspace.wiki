@@ -112,6 +112,12 @@
 - Terminal-Normalモードに切り替え: `C-w N`
   - `a` か `i` でTerminal-Normalモードから抜ける
 
+## 小技
+- コマンド結果をvimに出力する
+  - grepの結果を出力する: `:tab term git grep hogehoge`
+  - routesの結果を出力する: `:tab term bin/rake routes`
+  - カレントファイルのgit diffの結果を出力する: `:term git diff %`
+
 # インデント
 - 現在行をインデント: **`>>`**
 - 現在行のインデント解除: **`<<`**
@@ -165,4 +171,7 @@
 
 # gitgutter
 - 次のハンクに移動: **`]c`**
-- 前の半国移動: **`[c`**
+- 前のハンクに移動: **`[c`**
+- ハンクをステージする: `<Leader>hs`
+- ハンクの変更を取り消す: `<Leader>hu`
+- 変更をプレビュー: `<Leader>hp`
