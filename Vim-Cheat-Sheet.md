@@ -177,6 +177,11 @@
 - ハンクの変更を取り消す: `<Leader>hu`
 - 変更をプレビュー: `<Leader>hp`
 
+# vimdiff
+- 差分情報を強制的に更新する: `:diffupdate`, `:diff`
+- もう一つのバッファの変更をgetする: `:diffget`, `do`, 選択して`:diffget`
+- もう一つのバッファに現在のバッファの変更をputする: `:diffput`, `dp`, 選択して`:diffput`
+
 # よく使うGit操作
 ## git status
 - `:term git status`でstatusの結果を出力する
