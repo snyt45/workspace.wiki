@@ -118,7 +118,7 @@
 
 ## 小技
 - コマンド結果をvimに出力する
-  - grepの結果を出力する: `:tab term git grep hogehoge`
+  - grepの結果を出力する: `:tab term git grep -rc hogehoge .`
   - routesの結果を出力する: `:tab term bin/rake routes`
   - カレントファイルのgit diffの結果を出力する: `:term git diff %`
 
