@@ -28,4 +28,12 @@
 ## fixup
 1. 修正したものをaddする
 2. `git commit —fixup [マージ先コミット]`でfixupコミットを作成する
-3. `git rebase -i —-autosquash HEAD~2`でまとめたいコミットの下にfixupコミットがきていることを確認してエディタを閉じる
+3. `git rebase -i —-autosquash HEAD~n`でまとめたいコミットの下にfixupコミットがきていることを確認してエディタを閉じる
+
+## 対象のコミットメッセージを変更する
+参考：https://docs.github.com/ja/pull-requests/committing-changes-to-your-project/creating-and-editing-commits/changing-a-commit-message
+
+1. `git rebase -i HEAD~2`
+2. 該当コミットの`pick`を`reword`に変更してエディタを閉じる
+3. コミットファイルが開くのメッセージを変更してエディタを閉じる
+4. `git push -f`する
