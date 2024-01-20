@@ -147,3 +147,8 @@ wsl --install -d Ubuntu-22.04
   - 該当のプロファイルが出てこない場合
     - 設定 > 該当のプロファイル > ドロップダウンからプロファイルを非表示にする を OFF にする
 - 「WSL2構築後に行う設定」の手順を実施する
+
+## WSL2で apt-get update するときに一時接続エラーになる
+- /etc/wsl.conf の [network] の設定を削除 -> wsl --shutdown
+
+
