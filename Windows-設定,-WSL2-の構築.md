@@ -139,3 +139,11 @@ wsl --install -d Ubuntu-22.04
       2. Windows Terminal > 設定 > JSONファイルを開く > shemesに追加する
         - ![](https://firebasestorage.googleapis.com/v0/b/firescript-577a2.appspot.com/o/imgs%2Fapp%2Fyuta_sano%2FSjYZvSjZLB.png?alt=media&token=107c48b8-f3e6-402c-9281-869a81882e6d)
       3. プロファイル > 規定値 > 外観 > 配色を「Gruvbox Dark」に変更する
+
+## WSL2の調子が悪いときにインストールしなおす
+- `wsl --unregister Ubuntu-22.04`
+- Windows Terminalのプロファイルから該当のプロファイルを削除する
+- `wsl --install -d Ubuntu-22.04`
+  - 該当のプロファイルが出てこない場合
+    - 設定 > 該当のプロファイル > ドロップダウンからプロファイルを非表示にする を OFF にする
+- 「WSL2構築後に行う設定」の手順を実施する
