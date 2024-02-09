@@ -37,3 +37,6 @@
 2. 該当コミットの`pick`を`reword`に変更してエディタを閉じる
 3. コミットファイルが開くのメッセージを変更してエディタを閉じる
 4. `git push -f`する
+
+## edit
+https://qiita.com/y_ito/items/549705bef98ca7f7a2fc
