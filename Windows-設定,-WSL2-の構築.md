@@ -108,12 +108,12 @@ wsl --install -d Ubuntu-24.04
           - HackGen Console NF
         - フォントサイズ
           - 11
-  - プロファイル： Ubuntu-22.04
+  - プロファイル： Ubuntu-24.04
     - 全般
       - 名前
         - 「snyt45」に設定
       - 開始ディレクトリ
-        - `\\wsl.localhost\Ubuntu-22.04\home\snyt45`に設定
+        - `\\wsl.localhost\Ubuntu-24.04\home\snyt45`に設定
         - 設定が上手くいかない場合は、[こちら](https://creepfablic.site/2022/06/28/wsl2-default-login-user-change/)をもとにデフォルトユーザーを設定する
       - タブタイトル名
         - 「snyt45」に設定
