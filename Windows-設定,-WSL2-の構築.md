@@ -68,8 +68,8 @@
 - 各アカウントでサインイン
 
 ### Visual Studio Code
-- 「Get Started with VS Code」 > 「Sync to and from other devices」を選択すると出てくる「Enable Setting Sync」 > 「Sign in & Turn on」 > 「Sign in with GitHub」 > Continue > Visual Studio Codeを開く > Open
-  - 設定が同期できたらRestart
+- 左下のアカウントマークからバックアップ&設定同期を行う。
+  - 設定同期後、VSCodeを再起動する
 
 ## WSL2構築
 
