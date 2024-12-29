@@ -82,7 +82,7 @@ wsl --update
 Ubuntu をインストールする。
 
 ```
-wsl --install -d Ubuntu-22.04
+wsl --install -d Ubuntu-24.04
 ```
 
 ## WSL2構築後に行う設定
