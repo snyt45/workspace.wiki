@@ -13,14 +13,8 @@
   - https://www.google.co.jp/ime/
 - KensingtonWorks
   - https://www.kensington.com/ja-jp/p/%E8%A3%BD%E5%93%81/%E3%82%B3%E3%83%B3%E3%83%88%E3%83%AD%E3%83%BC%E3%83%AB/%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%E3%83%9C%E3%83%BC%E3%83%AB/slimblade-pro%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%E3%83%9C%E3%83%BC%E3%83%AB3/
-- Heptabase
-  - https://heptabase.com/
 - Ankerwork
   - https://us.ankerwork.com/pages/download-software
-- TaskChute Cloud
-  - https://taskchute.cloud/users/appdownload
-- Immersed
-  - https://immersed.com/
 
 ## ソフトウェアの設定
 
