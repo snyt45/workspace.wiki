@@ -1,42 +1,49 @@
-# diff
-- インデックスとワークツリーを比較する
-  - `git diff`
-- コミット間を比較する
-  - `git diff [コミット]..[コミット]`
-- HEADとインデックスを比較する
-  - `git diff --staged`, `git diff --cached`
+## add
+```sh
+# 特定の変更をaddする
+git add -p
 
-# difftool
-- 差分をvimdiffで表示する
-  - `git difftool --tool=vimdiff`
-- 差分をvimdiffで表示する（プロンプトなし）
-  - `git difftool --tool=vimdiff --no-prompt`
+# 全て取り消し
+git reset HEAD
 
-# reset
+# ファイル指定して取り消し
+git reset HEAD [ファイルパス]
+```
 
-# branch
-- 現在あるブランチを確認
-  - `git branch`
-- リモートリポジトリのブランチも含めて確認
-  - `git branch -a`
+## diff
 
-# checkout
-- ファイルをインデックスの状態に戻す（addしていたらaddしている状態、addしていなければHEADの状態）
-  - `git checkout -- [ファイル名]`
+```sh
+# addしたファイルの差分
+git diff --cached
+git diff --staged
+```
 
-# rebase
 ## fixup
-1. 修正したものをaddする
-2. `git commit —fixup [マージ先コミット]`でfixupコミットを作成する
-3. `git rebase -i —-autosquash HEAD~n`でまとめたいコミットの下にfixupコミットがきていることを確認してエディタを閉じる
 
-## 対象のコミットメッセージを変更する
-参考：https://docs.github.com/ja/pull-requests/committing-changes-to-your-project/creating-and-editing-commits/changing-a-commit-message
+```sh
+git add [ファイル名]
+git commit --fixup [対象のコミットハッシュ]
+# 例：git rebase -i --autosquash HEAD~3
+git rebase -i --autosquash [引数]
+```
 
-1. `git rebase -i HEAD~2`
-2. 該当コミットの`pick`を`reword`に変更してエディタを閉じる
-3. コミットファイルが開くのメッセージを変更してエディタを閉じる
-4. `git push -f`する
+## 未追跡ファイル削除
 
-## edit
-https://qiita.com/y_ito/items/549705bef98ca7f7a2fc
+```sh
+# 未追跡ファイルの削除（削除時に確認）
+git clean -n
+git clean -n [削除するファイル名]
+
+# 未追跡ファイルの削除
+git clean -f [削除するファイル名]
+```
+
+## 過去のコミット削除
+```sh
+# 例：git rebase -i HEAD~2
+git rebase -i <引数>
+# エディタが立ち上がるので削除したいコミットの行を削除し保存する
+# 例：
+# pick db17330d コミット1
+# pick 565d7376 コミット2 <- この行を削除
+```
