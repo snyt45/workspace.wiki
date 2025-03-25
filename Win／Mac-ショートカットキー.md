@@ -45,6 +45,8 @@
 | Fix Grammar | Shift + Control + G |
 | Correct Error | Shift + Control + T |
 
+参考：https://zenn.dev/ryo_kawamata/articles/a75bcceeff9e7b
+
 ### その他
 
 | 説明 | コマンド |
