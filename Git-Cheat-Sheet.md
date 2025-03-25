@@ -34,6 +34,13 @@ git commit --fixup [対象のコミットハッシュ]
 git rebase -i --autosquash [引数]
 ```
 
+## show
+
+```sh
+# 特定のコミットの変更内容を確認する
+git show [コミットハッシュ]
+```
+
 ## 未追跡ファイル削除
 
 ```sh
