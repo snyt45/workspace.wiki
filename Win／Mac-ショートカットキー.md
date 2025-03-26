@@ -29,13 +29,13 @@
 
 | コマンド | 説明 |
 | --- | --- |
-| Control + C | Chrome |
-| Control + S | Slack |
-| Control + G | Gather |
-| Control + T | Tana |
-| Control + W | Warp |
-| Control + V | VSCode |
-| Control + N | Raycast Note |
+| Option + C | Chrome |
+| Option + S | Slack |
+| Option + G | Gather |
+| Option + T | Tana |
+| Option + W | Warp |
+| Option + V | VSCode |
+| Option + N | Raycast Note |
 
 ### AIコマンド
 
