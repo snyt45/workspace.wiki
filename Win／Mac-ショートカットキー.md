@@ -2,7 +2,7 @@
 
 |  | Win | Win App | Mac | Mac App |
 | --- | --- | --- | --- | --- |
-| アプリランチャー | Alt + Space | PowerToys Run | |  |
+| アプリランチャー | Alt + Space | PowerToys Run | Option + Space | Raycast |
 | ウィンドウ切り替え | Alt + tab | - | Command + Tab | Alt Tab |
 
 # Mac便利ショートカットキー
@@ -15,7 +15,7 @@
 | 選択範囲をスクショ | Shift + Command + F4 |
 | 選択範囲をスクショ（クリップボード） | Shift + Option + Command + F4 |
 | 画面録画 | Shift + Command + F5 |
-| 次のウィンドウを操作対象にする | Control + F1 | 
+| 次のウィンドウを操作対象にする | Option + Tab | 
 
 ## Warp
 
@@ -29,22 +29,30 @@
 
 | コマンド | 説明 |
 | --- | --- |
-| Option + C | Chrome |
-| Option + S | Slack |
-| Option + G | Gather |
-| Option + T | Tana |
-| Option + W | Warp |
-| Option + V | VSCode |
-| Option + N | Raycast Note |
+| Command Command | Tana |
+| Command + T | Warp |
+| Command + N | Raycast Note |
+
+### ウィンドウ操作
+
+| コマンド | 説明 |
+| --- | --- |
+| Left Half | Command + Shift + H |
+| Center Half | Command + Shift + J |
+| Right Half | Command + Shift + L |
+| Maximize | Command + Shift + Enter |
+| Switch Windows | Command + Shift + S |
+
+※Half系のコマンドは連打することサイズが可変してくれる
 
 ### AIコマンド
 
 | 説明 | コマンド |
 | --- | --- |
-| to Japanese | Shift + Control + C |
-| to English | Shift + Control + E |
-| Fix Grammar | Shift + Control + G |
-| Correct Error | Shift + Control + T |
+| to Japanese | Command + Control + C |
+| to English | Command + Control + E |
+| Fix Grammar | Command + Control + G |
+| Correct Error | Command + Control + T |
 
 参考：https://zenn.dev/ryo_kawamata/articles/a75bcceeff9e7b
 
@@ -52,5 +60,5 @@
 
 | 説明 | コマンド |
 | --- | --- |
-| Clipboard History | Command + Control + C|
+| Clipboard History | Command + Control + H |
 
