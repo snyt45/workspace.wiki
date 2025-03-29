@@ -41,6 +41,18 @@ git rebase -i --autosquash [引数]
 git show [コミットハッシュ]
 ```
 
+## rebase
+### edit
+
+```sh
+git rebase -i HEAD~3
+# 該当のコミットを e にして、wq
+# 該当のコミット後の状態になるので、リセットしてコミットし直す
+git reset --soft HEAD^
+git commit
+git rebase --continue
+```
+
 ## 未追跡ファイル削除
 
 ```sh
