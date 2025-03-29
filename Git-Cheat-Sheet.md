@@ -42,7 +42,7 @@ git show [コミットハッシュ]
 ```
 
 ## rebase
-### edit
+### 過去のコミットを修正する
 
 ```sh
 git rebase -i HEAD~3
@@ -51,6 +51,13 @@ git rebase -i HEAD~3
 git reset --soft HEAD^
 git commit
 git rebase --continue
+```
+
+### 過去のコミットを削除する
+
+```sh
+git rebase -i HEAD~3
+# 該当のコミットの行を削除して、wq
 ```
 
 ## 未追跡ファイル削除
