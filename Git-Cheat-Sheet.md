@@ -45,7 +45,7 @@ git show [コミットハッシュ]
 
 ```sh
 # 指定のファイルだけstashする
-git stash push Gemfile  Gemfile.lock
+git stash push Gemfile Gemfile.lock
 ```
 
 ## rebase
