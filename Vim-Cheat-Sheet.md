@@ -214,6 +214,7 @@ endif
 
 | 説明 | デフォルト | カスタム |
 | --- | --- | --- |
+| CtrlPの起動 | :CtrlP | ,, |
 | バッファの一覧 | :CtrlPBuffer | ,b |
 | タグの一覧 | :CtrlPTag | ,t |
 | 現在のファイルのタグ一覧 | :CtrlPBuffer | ,f |
@@ -233,7 +234,7 @@ endif
 
 | 説明 | デフォルト | カスタム |
 | --- | --- | --- |
-| .tagファイルを作成 | ctags -R -f '.tags' | - |
+| .tagファイルを作成 | ctags -R -f '.tags' | :Maketags |
 | カーソル下の定義元に移動する | C-] | - |
 | カーソル下の定義元に移動する（複数ある場合にプロンプト表示 | g C-] | - |
 
@@ -259,6 +260,12 @@ endif
 | マークしたファイルをコピーする | mc | - | 
 | マークしたファイルを移動する | mm | - | 
 
+## caw
+
+| 説明 | デフォルト | カスタム |
+| --- | --- | --- |
+| コメントアウト/インのトグル | gcc | - | 
+
 ## GitGutter
 
 | 説明 | デフォルト | カスタム |
@@ -273,18 +280,17 @@ endif
 
 | 説明 | デフォルト | カスタム |
 | --- | --- | --- |
-|  | :LspDefinition | gd |
-|  | :LspDocumentSymbolSearch| gs | 
-|  | :LspWorkspaceSymbolSearch | gS | 
-|  | :LspReferences | gr | 
-|  | :LspImplementation | gi | 
-|  | :LspTypeDefinition | gt | 
-|  | :LspRename | ,rn | 
-|  | :LspDefinition | gd | 
-|  | :LspPreviousDiagnostic | [g | 
-|  | :LspNextDiagnostic | ]g | 
-|  | :LspHover | K | 
-|  | :LspDocumentDiagnostics | D | 
+| カーソル位置の変数やメソッドの定義場所にジャンプ | :LspDefinition | gd |
+| 現在開いているファイル内のシンボル（関数、変数、クラスなど）を検索 | :LspDocumentSymbolSearch| gs | 
+| ワークスペース全体（プロジェクト全体）でシンボルを検索します | :LspWorkspaceSymbolSearch | gS | 
+| カーソル位置の要素の参照箇所をすべて検索 | :LspReferences | gr | 
+| インターフェースや抽象メソッドの実装を検索 | :LspImplementation | gi | 
+| 変数の型定義にジャンプ | :LspTypeDefinition | gt | 
+| シンボルの名前を一括変更 | :LspRename | ,rn | 
+| 前の診断（エラーや警告）に移動 | :LspPreviousDiagnostic | [g | 
+| 次の診断（エラーや警告）に移動 | :LspNextDiagnostic | ]g | 
+| カーソル位置の要素について詳細情報を表示 | :LspHover | K | 
+| 診断実行 | :LspDocumentDiagnostics | D | 
 
 # Tips
 
