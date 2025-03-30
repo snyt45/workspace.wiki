@@ -269,6 +269,23 @@ endif
 | ハンクの変更を取り消す | <Leader>hu | - | 
 | 変更をプレビュー | <Leader>hp | - | 
 
+## Vim LSP
+
+| 説明 | デフォルト | カスタム |
+| --- | --- | --- |
+|  | :LspDefinition | gd |
+|  | :LspDocumentSymbolSearch| gs | 
+|  | :LspWorkspaceSymbolSearch | gS | 
+|  | :LspReferences | gr | 
+|  | :LspImplementation | gi | 
+|  | :LspTypeDefinition | gt | 
+|  | :LspRename | ,rn | 
+|  | :LspDefinition | gd | 
+|  | :LspPreviousDiagnostic | [g | 
+|  | :LspNextDiagnostic | ]g | 
+|  | :LspHover | K | 
+|  | :LspDocumentDiagnostics | D | 
+
 # Tips
 
 - コマンド結果をvimに出力する
