@@ -41,6 +41,13 @@ git rebase -i --autosquash [引数]
 git show [コミットハッシュ]
 ```
 
+## stash
+
+```sh
+# 指定のファイルだけstashする
+git stash push Gemfile  Gemfile.lock
+```
+
 ## rebase
 ### 過去のコミットを修正する
 
