@@ -23,6 +23,8 @@
 | --- | --- |
 | 画面垂直分割 | Command + D |
 | 画面水平分割 | Shift + Command + D |
+| 次のタブへ移動| Control + ] |
+| 前のタブへ移動 | Control + [ |
 
 ## Raycast
 ### アプリ起動
