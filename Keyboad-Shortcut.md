@@ -16,6 +16,9 @@
 | 選択範囲をスクショ（クリップボード） | Shift + Option + Command + F4 |
 | 画面録画 | Shift + Command + F5 |
 | 次のウィンドウを操作対象にする | Option + Tab | 
+| (Mission Control)次の操作スペースに移動 | Control + 1 | 
+| (Mission Control)前の操作スペースに移動 | Control + 2 | 
+
 
 ## Warp
 
