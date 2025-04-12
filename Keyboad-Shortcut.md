@@ -52,6 +52,8 @@
 
 ### AIコマンド
 
+↓ 現在は使っていない。
+
 | 説明 | コマンド |
 | --- | --- |
 | to Japanese | Command + Control + C |
@@ -66,4 +68,5 @@
 | 説明 | コマンド |
 | --- | --- |
 | Clipboard History | Command + Control + H |
+| Translate | Command + Control + C |
 
