@@ -34,9 +34,9 @@
 
 | コマンド | 説明 |
 | --- | --- |
-| Command Command | Tana |
-| Command + T | Warp |
-| Command + N | Raycast Note |
+| Option + T | Tana |
+| Option + W | Warp |
+| Option + C | Claude |
 
 ### ウィンドウ操作
 
