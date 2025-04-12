@@ -34,8 +34,8 @@
 
 | コマンド | 説明 |
 | --- | --- |
-| Option + T | Tana |
-| Option + W | Warp |
+| Option + N(Note) | Tana |
+| Option + T(Terminal) | Warp |
 | Option + C | Claude |
 
 ### ウィンドウ操作
