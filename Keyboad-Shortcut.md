@@ -74,3 +74,10 @@
 | --- | --- |
 | Clipboard History | Command + Control + H |
 
+### RaycastのQuicklinkに登録する
+
+- Google翻訳
+- Keyboard Shortcut
+- Tmux Cheat Sheet
+- Vim Cheat Sheet
+- Git Cheat Sheet
