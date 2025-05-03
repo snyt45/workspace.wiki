@@ -73,5 +73,4 @@
 | 説明 | コマンド |
 | --- | --- |
 | Clipboard History | Command + Control + H |
-| Translate | Command + Control + C |
 
