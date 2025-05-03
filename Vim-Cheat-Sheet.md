@@ -237,7 +237,7 @@ Vimでたくさんファイルを開いた状態でそのまま閉じると再�
 | --- | --- | --- |
 | CtrlPの起動 | :CtrlP | ,, |
 | バッファの一覧 | :CtrlPBuffer | ,b |
-| タグの一覧 | :CtrlPTag | ,t |
+| タブの一覧 | :CtrlPSmartTabs | ,t |
 | 現在のファイルのタグ一覧 | :CtrlPBuffer | ,f |
 | quickfixの一覧 | :CtrlPQuickfix | ,q |
 | 最近開いたファイルを検索 | :CtrlPMRUFiles | - |
