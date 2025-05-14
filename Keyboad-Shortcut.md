@@ -81,3 +81,7 @@
 - Tmux Cheat Sheet
 - Vim Cheat Sheet
 - Git Cheat Sheet
+
+### DeepLのCtrl + CがVimで誤動作する
+
+DeepLの設定 > オフにしたアプリに追加する（Warp, VSCode）
