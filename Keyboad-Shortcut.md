@@ -3,7 +3,8 @@
 |  | Win | Win App | Mac | Mac App |
 | --- | --- | --- | --- | --- |
 | アプリランチャー | Alt + Space | PowerToys Run | Option + Space | Raycast |
-| ウィンドウ切り替え | Alt + tab | - | Command + Tab | Alt Tab |
+| ウィンドウ切り替え | Alt + tab | - | Command + Tab | Mac標準 |
+| アプリ内ウィンドウ切り替え | - | - | Option + Tab（設定で「選択されたウィンドウを表示にする」） | Alt Tab |
 
 # Mac便利ショートカットキー
 ## Mac
