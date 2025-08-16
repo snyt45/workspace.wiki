@@ -34,9 +34,11 @@
 
 | コマンド | 説明 |
 | --- | --- |
-| Option + N(Note) | Tana |
+| Option + I | Inkdrop |
 | Option + T(Terminal) | Warp |
 | Option + C | Claude |
+| Option + S | Slack |
+| Option + V | VSCode |
 
 ### ウィンドウ操作
 
@@ -79,4 +81,4 @@
 
 ### DeepLのCtrl + CがVimで誤動作する
 
-DeepLの設定 > オフにしたアプリに追加する（Warp, VSCode）
+DeepLの設定 > オフにしたアプリに追加する（Warp, VSCode, Inkdrop）
