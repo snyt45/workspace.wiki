@@ -15,14 +15,9 @@
 
 | 説明 | コマンド | カスタム |
 | --- | --- | --- |
-| 現在開いているアプリのウィンドウを縮小して一覧表示する | 3本指を上にスワイプ | |
-| ウィンドウをタイル表示する | ウィンドウを画面の端にドラッグしてタイル表示<br>Optionキー押しながらドラッグしてタイル表示 | |
-| 選択範囲をスクショ | Shift + Command + F4 | |
-| 選択範囲をスクショ（クリップボード） | Shift + Option + Command + F4 | |
-| 画面録画 | Shift + Command + F5 | |
-| 次のウィンドウを操作対象にする | Option + Tab | |
-| Mission Control | | F3 |
-| Mission Control（アプリケーションウィンドウ） | | F4 |
+| 選択範囲をスクショ | Shift + Command + 4 | |
+| 選択範囲をスクショ（クリップボード） | Shift + Option + Command + 4 | |
+| 画面録画 | Shift + Command + 5 | |
 
 
 ## Warp
